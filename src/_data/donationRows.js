@@ -7,6 +7,21 @@ function slugify(text) {
 
 const extraRows = [
   {
+    name: 'Content Creation',
+    tagline: 'Help us document and share the TRAINING ADAM story',
+    emoji: '📹',
+    url: '/donate',
+    domain: 'www.trainingadam.com',
+    branchDonations: [
+      { image: 'donation-video.jpg', name: 'Video Equipment', short: 'Cameras and recording gear', description: 'Donate cameras, tripods, microphones, lighting, and other video production equipment to help us create compelling content.' },
+      { image: 'donation-photography.jpg', name: 'Photography Equipment', short: 'Cameras and lenses', description: 'Share camera gear, lenses, lighting, and accessories for capturing our work and community impact.' },
+      { image: 'donation-editing.jpg', name: 'Editing Software', short: 'Video and photo editing tools', description: 'Contribute licenses or software for video editing, photo editing, and graphic design to enhance our content production.' },
+      { image: 'donation-drone.jpg', name: 'Drone Services', short: 'Aerial photography and videography', description: 'Offer drone services or equipment to capture stunning aerial views of our builds and land.' },
+      { image: 'donation-graphics.jpg', name: 'Graphic Design', short: 'Design skills and time', description: 'Contribute your design talent to create graphics, social media content, and promotional materials.' },
+      { image: 'donation-media-skills.jpg', name: 'Media Production Skills', short: 'Videography and storytelling', description: 'Volunteer your media production, videography, or storytelling skills to help tell our mission.' },
+    ],
+  },
+  {
     name: 'Food',
     tagline: 'Fresh and shelf-stable food for gatherings, workdays and neighbors',
     emoji: '🍎',
