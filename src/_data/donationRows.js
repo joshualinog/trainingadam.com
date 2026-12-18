@@ -11,6 +11,7 @@ const extraRows = [
     tagline: 'Fresh and shelf-stable food for gatherings, workdays and neighbors',
     emoji: '🍎',
     url: '/donate',
+    domain: 'www.trainingadam.com',
     branchDonations: [
       { image: 'donation-produce.jpg', name: 'Fresh Produce', short: 'Fruit and vegetables', description: 'Share garden surplus or farm-fresh produce for community meals and workdays.' },
       { image: 'donation-pantry.jpg', name: 'Pantry Staples', short: 'Shelf-stable food', description: 'Rice, beans, flour, canned goods and other staples that keep and feed many people.' },
@@ -25,6 +26,7 @@ const extraRows = [
     tagline: 'Everything we need to keep building',
     emoji: '🧱',
     url: '/donate',
+    domain: 'www.trainingadam.com',
     branchDonations: [
       { image: 'donation-lumber.jpg', name: 'Wood and Lumber', short: 'Framing, decking and reclaimed wood', description: 'New or reclaimed lumber for sheds, coops, planters and tiny structures.' },
       { image: 'donation-hardware.jpg', name: 'Hardware', short: 'Screws, hinges and latches', description: 'Fasteners, hinges, latches and brackets for every build.' },
@@ -39,6 +41,7 @@ const extraRows = [
     tagline: 'Offer a place or a time to bring people together',
     emoji: '🗓️',
     url: '/donate',
+    domain: 'www.trainingadam.com',
     branchDonations: [
       { image: 'donation-venue.jpg', name: 'Event Venue', short: 'A place for gatherings', description: 'Host a community event, work party or celebration at your venue.' },
       { image: 'donation-workshop-space.jpg', name: 'Workshop Space', short: 'Room for learning', description: 'Lend a barn, garage or classroom for hands-on workshops.' },
