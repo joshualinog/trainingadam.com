@@ -6,6 +6,8 @@
       <p class="mx-auto mt-4 max-w-2xl text-lg text-night-bordeaux-500">These are some ideas, but not a limit. Tap any item to learn more, or open a branch to see everything it needs.</p>
     </div>
 
+    {% include "feature-donation-list-item.njk" %}
+
     <ul role="list" class="mt-12 divide-y divide-night-bordeaux-500/10">
       {% for b in donationRows %}
       <li class="flex flex-wrap items-center justify-between gap-x-6 gap-y-4 py-5 sm:flex-nowrap">
